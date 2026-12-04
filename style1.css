@@ -1,0 +1,218 @@
+*{
+    margin: 0;
+    padding: 0;
+    
+}
+.navbar{
+    background-color: black;
+    align-content: center;
+    text-align: center;
+    padding: 9px;
+}
+.logo{
+    color: #f5c16c;
+    font-size: 25px;
+    font-family: Georgia, serif;
+    font-weight: bold;
+    margin-right: 20px;
+    padding: 20;
+}
+.nav-links a{
+    font-size: small;
+    text-transform: uppercase;
+    color: whitesmoke;
+    text-decoration: none;
+    border: 1px solid burlywood;
+    border-radius: 20px;
+    padding: 2px 6px;
+    margin: 10px;
+}
+.hero{
+    padding: 50px 50px;
+    text-align: center;
+    background-color: rgb(163, 72, 8);
+    color: antiquewhite;
+    border:5px solid #f8cf8d;
+    
+
+}
+.hero-small{
+    font-style: italic;
+}
+.hero-title{
+    text-transform: uppercase;
+    font-family: Georgia,serif;
+    font-size: 2.5rem;
+    padding: 1px 10px;
+    margin: 10px;
+}
+.hero-text{
+    font-size: 25px;
+    margin-bottom: 30px;
+}
+.btn{
+    text-decoration: none;
+    text-transform: uppercase;
+    margin-top: 70px;
+    padding: 10px;
+    border: 1px solid  goldenrod;
+    color: antiquewhite;
+    border-radius: 20px;
+    background-color: rgb(63, 39, 1);
+}
+.section{
+    text-align: center;
+    background-color: white;
+
+
+}
+.section-title1{
+
+    padding-top: 3rem;
+    padding-bottom: 5px;
+    display:inline-block;
+    border-bottom: 2px solid rgb(204, 100, 35);
+    padding-left: 120px;
+    padding-right: 120px;
+    
+}
+.about-text{
+    margin: 20px 200px 0px;
+    padding-bottom: 2rem;
+
+
+}
+.section-title2{
+    padding-bottom: 5px;
+    display:block;
+    border-bottom: 2px solid rgb(204, 100, 35);
+    padding-left: 120px;
+    padding-right: 120px;
+    max-width: 150px;
+    margin-left: 260px;
+    margin-top: 20px
+
+
+}
+#menu{
+    max-width: 900px;
+    margin-left:130px;
+    border: 2px solid rgb(163, 72, 8);
+    border-radius: 1rem;
+    display:block;
+    background-color: rgb(255, 177, 135);
+
+}
+.card{
+    height:200px;
+    width:250px;
+    border: 2px solid rgb(204, 100, 35);
+    display:inline-block;
+    margin: 20px;
+    background-color: #f3d9ae;
+    border-radius: 2%;
+}
+.card-icon{
+    height: 60px;
+    width: 60px;
+    border:2px dotted red;
+    justify-content: center;
+    border-radius: 50%;
+    font-size: 3rem;
+    margin-left: 4.7rem;
+    padding: 20px 20px;
+    margin-top: 10px;
+    background-color: rgb(246, 167, 103);
+    
+
+}
+.offer{
+    padding:20px 20px;
+    text-align: center;
+    border: 5px dotted rgb(44, 40, 36);
+    margin:10px;
+    background-color: rgb(190, 152, 26);
+    font-size: larger;
+}
+#reviews{
+    padding:3px;
+    background-color: white;
+    padding-left: 110px;
+
+}
+.section-title3{
+
+    padding-bottom: 10px;
+    display:block;
+    border-bottom: 2px solid rgb(204, 100, 35);
+    padding-left: 120px;
+    padding-right: 120px;
+    max-width: 200px;
+    margin-left: 260px;
+    margin-top: 20px
+}
+.reviews-box{
+    padding: 20px ;
+    background-color: rgb(253, 230, 230);
+    max-width: 500px;
+    margin-left: 13rem;
+    margin-top: 10px;
+    height:300px;
+    overflow-y: scroll;
+    
+}
+.review{
+    padding: 20px ;
+    border-left: 3px solid cadetblue;
+    margin-bottom: 10px;
+
+
+}
+#contact{
+    max-width:900px;
+    margin-left:8.5rem;
+    display:block;
+    background-color: rgb(255, 243, 189);
+
+}
+.info-box{
+     height:200px;
+    width:250px;
+    border: 2px solid rgb(204, 100, 35);
+    display:inline-block;
+    margin: 20px;
+    background-color: #f3d9ae;
+    border-radius: 2%;
+}
+.info-title{
+    height: 60px;
+    width: 60px;
+    border:2px dotted red;
+    justify-content: center;
+    border-radius: 50%;
+    font-size: 3rem;
+    margin-left: 4.5rem;
+    padding: 20px 20px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    background-color: rgb(246, 167, 103);
+}
+.section-title{
+    padding-bottom: 5px;
+    display:block;
+    border-bottom: 2px solid rgb(204, 100, 35);
+    padding-left: 120px;
+    padding-right: 120px;
+    max-width: 150px;
+    margin-left: 260px;
+    margin-top: 20px;
+    padding-top: 10px;
+
+}
+.footer{
+    background-color: rgb(163, 72, 8);
+    color: antiquewhite;
+    text-align: center;
+    padding: 20px;
+    font-size: larger;
+}
