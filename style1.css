@@ -172,7 +172,7 @@
     max-width:900px;
     margin-left:8.5rem;
     display:block;
-    background-color: rgb(255, 243, 189);
+    background-color: white;
 
 }
 .info-box{
@@ -181,8 +181,8 @@
     border: 2px solid rgb(204, 100, 35);
     display:inline-block;
     margin: 20px;
-    background-color: #f3d9ae;
-    border-radius: 2%;
+    background-color:  rgb(246, 233, 193);
+    border-radius: 20%;
 }
 .info-title{
     height: 60px;
@@ -207,6 +207,7 @@
     margin-left: 260px;
     margin-top: 20px;
     padding-top: 10px;
+    border-radius: 20%;
 
 }
 .footer{
