@@ -90,16 +90,16 @@
     padding-right: 120px;
     max-width: 150px;
     margin-left: 260px;
-    margin-top: 20px
+    margin-top: 20px;
+    margin:20px auto 0;
 
 
 }
 #menu{
     max-width: 900px;
-    margin-left:130px;
+    margin: 0 auto;
     border: 2px solid rgb(163, 72, 8);
     border-radius: 1rem;
-    display:block;
     background-color: rgb(255, 177, 135);
 
 }
